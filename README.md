@@ -1,2 +1,1 @@
 # Kazazero
-its uhh..
